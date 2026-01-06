@@ -1,0 +1,29 @@
+.selectPointTypeControl {
+  position: absolute;
+}
+.selectPointTypeControl .control-btns {
+  display: flex;
+}
+
+.selectPointTypeControl .control-btns .turnPoint,
+.selectPointTypeControl .control-btns .taskPoint {
+  padding: 0 8px;
+  background-color: #fff;
+  color: #000;
+  width: fit-content;
+  word-break: keep-all;
+  text-align: center;
+  line-height: 26px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.selectPointTypeControl .control-btns .turnPoint:hover,
+.selectPointTypeControl .control-btns .taskPoint:hover {
+  background-color: rgb(218, 218, 218);
+}
+
+.selectPointTypeControl .control-btns .turnPoint {
+  margin-right: 8px;
+}

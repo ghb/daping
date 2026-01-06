@@ -1,0 +1,42 @@
+{
+  "name": "adev",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "@easydarwin/easyplayer": "^5.1.1",
+    "@ffmpeg/ffmpeg": "^0.12.10",
+    "@jiaminghi/data-view": "^2.4.4",
+    "@mapbox/mapbox-gl-geocoder": "^5.0.3",
+    "@turf/turf": "^7.1.0",
+    "bmap-draw": "^1.0.36",
+    "copy-webpack-plugin": "^5.1.2",
+    "easy-player": "^2.2.7",
+    "element-ui": "^2.15.14",
+    "flv.js": "^1.6.2",
+    "less": "^3.9.0",
+    "less-loader": "^5.0.0",
+    "lodash": "^4.17.21",
+    "mapbox-gl": "2.3.0",
+    "three": "^0.169.0",
+    "video.js": "^8.17.4",
+    "videojs": "^1.0.0",
+    "vue": "^2.6.10",
+    "vue-video-player": "^6.0.0",
+    "vuex": "3"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "^3.8.0",
+    "@vue/cli-plugin-eslint": "^3.8.0",
+    "@vue/cli-service": "^3.8.0",
+    "@vue/eslint-config-standard": "^4.0.0",
+    "babel-eslint": "^10.0.1",
+    "eslint": "^5.16.0",
+    "eslint-plugin-vue": "^5.0.0",
+    "vue-template-compiler": "^2.6.10"
+  }
+}
